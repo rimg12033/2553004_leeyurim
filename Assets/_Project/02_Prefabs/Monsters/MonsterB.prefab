@@ -348,6 +348,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 674b9becc92ed3441ab266775f687336, type: 3}
   - {fileID: 21300000, guid: bd8c448bb5591a84aa0d05e0475abaa9, type: 3}
   - {fileID: 21300000, guid: 5b963035e43230c4f8b0ea646b4c0c87, type: 3}
+  - {fileID: 21300000, guid: 5b963035e43230c4f8b0ea646b4c0c87, type: 3}
   walkFrames:
   - {fileID: 21300000, guid: 70820e771581e9a4293cf794e71550a4, type: 3}
   - {fileID: 21300000, guid: 8d49fe018b41619419edf91fc25fd10e, type: 3}
@@ -370,6 +371,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: c5adafd2886445ae9a5db50e8f0f8725, type: 3}
   - {fileID: 21300000, guid: 1d464995843f44a086ac99f1ffdf8ca3, type: 3}
   - {fileID: 21300000, guid: 301eb37247e5488da5397f985a800db7, type: 3}
+  - {fileID: 21300000, guid: 301eb37247e5488da5397f985a800db7, type: 3}
   hitFrames:
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
   - {fileID: 21300000, guid: 019310e61a4b4fc498a517e2997f9ed7, type: 3}
@@ -381,6 +383,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 934749e52f2961040b96612037ca6220, type: 3}
   - {fileID: 21300000, guid: 1c0f35cba07c5634d890467d91eedeed, type: 3}
   - {fileID: 21300000, guid: d885edf286277ef4695b75c30870155a, type: 3}
+  - {fileID: 21300000, guid: 8619bf23eed175146922ed295cb5914d, type: 3}
   - {fileID: 21300000, guid: 8619bf23eed175146922ed295cb5914d, type: 3}
   reverseWalkFrameOrder: 1
   idleFrameTimes: []
@@ -398,7 +401,7 @@ MonoBehaviour:
   attack1EffectStartFrame: 15
   attack1EffectOffset: {x: -1.85, y: 2.6, z: 0}
   attack1EffectScale: {x: 0.9, y: 0.9, z: 1}
-  attack1DamageFrame: 15
+  attack1DamageFrame: 4
   attack2EffectRenderer: {fileID: 2680925471173150453}
   attack2EffectFrames:
   - {fileID: 21300000, guid: d6759c0dd4348ef43be48615c9292674, type: 3}
@@ -408,7 +411,7 @@ MonoBehaviour:
   attack2EffectStartFrame: 15
   attack2EffectOffset: {x: -3.62, y: 2.2, z: 0}
   attack2EffectScale: {x: 0.4, y: 0.4, z: 1}
-  attack2DamageFrame: 15
+  attack2DamageFrame: 5
   attack1Sfx:
     clip: {fileID: 8300000, guid: 50419ca7116ccb94a9ba71f41db6fca0, type: 3}
     volume: 1
