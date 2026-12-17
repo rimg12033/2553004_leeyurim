@@ -470,7 +470,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &757331506
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1257,6 +1257,14 @@ MonoBehaviour:
   - image: {fileID: 21300000, guid: 44d5214871c9d184eb7c5f91b0ba6994, type: 3}
     video: {fileID: 0}
   - image: {fileID: 21300000, guid: d7b045af8506edc4ca905d690f861b97, type: 3}
+    video: {fileID: 0}
+  - image: {fileID: 21300000, guid: d81c63bef47de6e4db47d30b1bc697e2, type: 3}
+    video: {fileID: 0}
+  - image: {fileID: 21300000, guid: 7857b03132a9c414caa4c8616075ad7c, type: 3}
+    video: {fileID: 0}
+  - image: {fileID: 21300000, guid: 24a5888872f047a4cb53e9ab743e688f, type: 3}
+    video: {fileID: 0}
+  - image: {fileID: 21300000, guid: fa11ab8a7e4791345803007403599cab, type: 3}
     video: {fileID: 0}
   prevButtonObject: {fileID: 757331505}
   nextSceneName: BackgroundTest
